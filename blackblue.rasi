@@ -1,0 +1,106 @@
+/*
+ * Full black rofi theme, subtle dark blue border, default rofi layout
+ * Usage: rofi -show drun -theme ~/.config/rofi/blackblue.rasi
+ */
+
+* {
+    bg:         #000000;
+    bg-alt:     #0a0a0a;
+    fg:         #d0d0d0;
+    fg-dim:     #6b6b6b;
+    border-col: #1a2b4a;
+    sel-bg:     #0f1c33;
+    sel-fg:     #ffffff;
+
+    background-color: @bg;
+    text-color: @fg;
+    font: "monospace 11";
+}
+
+window {
+    background-color: @bg;
+    border: 2px;
+    border-color: @border-col;
+    padding: 0;
+}
+
+mainbox {
+    border: 0;
+    padding: 0;
+    children: [ inputbar, message, listview ];
+}
+
+message {
+    border: 1px 0 0 0;
+    border-color: @border-col;
+    padding: 4px;
+}
+
+textbox {
+    text-color: @fg;
+}
+
+listview {
+    fixed-height: 0;
+    border: 1px 0 0 0;
+    border-color: @border-col;
+    spacing: 2px;
+    scrollbar: false;
+    padding: 4px 0 0 0;
+}
+
+element {
+    border: 0;
+    padding: 4px 8px;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: @bg;
+    text-color: @fg;
+}
+
+element selected.normal {
+    background-color: @sel-bg;
+    text-color: @sel-fg;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+}
+
+element-icon {
+    background-color: transparent;
+}
+
+inputbar {
+    children: [ prompt, textbox-prompt-colon, entry, case-indicator ];
+    spacing: 0;
+    padding: 6px 8px;
+}
+
+prompt {
+    text-color: @fg;
+}
+
+textbox-prompt-colon {
+    expand: false;
+    str: ":";
+    margin: 0 0.3em 0 0;
+    text-color: @fg;
+}
+
+entry {
+    text-color: @fg;
+    placeholder: "";
+    placeholder-color: @fg-dim;
+}
+
+case-indicator {
+    text-color: @fg-dim;
+}
+
+mode-switcher {
+    enabled: false;
+}
