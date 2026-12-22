@@ -1,0 +1,25 @@
+#alacritty config file
+
+[window]
+opacity = 0.85
+padding = { x = 7, y = 1 }
+
+#blur = true
+
+[window.dimensions]
+columns = 140
+lines = 35
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font", style = "Normal" }
+
+size = 10
+
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/iterm.toml"
+]
+
+# run the command below to use alacritty themes
+# > mkdir -p ~/.config/alacritty/themes
+# > git clone https://github.com/alacritty/alacritty-theme ~/.config/alacritty/themes
